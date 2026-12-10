@@ -1,16 +1,23 @@
-## Hi there 👋
+### Hi there, I'm Ruhi! 👋🐈‍⬛
 
-<!--
-**ruhim96/ruhim96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Vulnerability & Risk Analyst** and CompTIA Security+ certified professional. I specialize in finding the unlocked doors, automating the grunt work, and translating technical chaos into clear business risk. 
 
-Here are some ideas to get you started:
+When I'm not auditing systems, I'm probably sketching cozy hill stations, learning Japanese, or hanging out with my cat.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🌲 My Work
+- **📂 The Cabin Security Journal:** My interactive portfolio featuring vulnerability assessments, automation workflows, and executive risk reports. [View Portfolio](https://github.com/ruhim96/the-cabin-security-journal)
+- **📄 My Resume:** [Download PDF](mailto:ruhimehta1510@gmail.com?subject=Requesting%20Resume) *(Email me for the latest version!)*
+
+---
+
+### 🛠️ Tech Stack & Focus
+- **Security:** Vulnerability Triage, Linux Privilege Escalation, Burp Suite, OSINT.
+- **Automation:** Bash Scripting, Workflow Optimization.
+- **Governance:** ISO 27001, NIST, Executive Reporting.
+
+---
+
+### 📬 Let's Connect
+- 📧 [ruhimehta1510@gmail.com](mailto:ruhimehta1510@gmail.com)
