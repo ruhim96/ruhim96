@@ -1,3 +1,4 @@
+   ![Profile Banner](./profile-banner.png)
 ### Hi there, I'm Ruhi! 👋🐈‍⬛
 
 I am a **Vulnerability & Risk Analyst** and CompTIA Security+ certified professional. I specialize in finding the unlocked doors, automating the grunt work, and translating technical chaos into clear business risk. 
