@@ -8,7 +8,7 @@ When I'm not auditing systems, I'm probably sketching cozy hill stations, learni
 
 ### 🌲 My Work
 - **📂 The Cabin Security Journal:** My interactive portfolio featuring vulnerability assessments, automation workflows, and executive risk reports. [View Portfolio](https://github.com/ruhim96/the-cabin-security-journal)
-- **📄 My Resume:** [Download PDF](mailto:ruhimehta1510@gmail.com?subject=Requesting%20Resume) *(Email me for the latest version!)*
+- **📄 My Resume:** [Download PDF](./Ruhi_Mehta_Vulnerability_Risk_Analyst.pdf) *(Email me for the latest version!)*
 
 ---
 
