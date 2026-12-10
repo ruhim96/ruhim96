@@ -2,6 +2,8 @@
 
 I am a **Vulnerability & Risk Analyst** and CompTIA Security+ certified professional. I specialize in finding the unlocked doors, automating the grunt work, and translating technical chaos into clear business risk. 
 
+I bridge the gap between complex technical vulnerabilities and clear business risk, ensuring leadership has actionable insights to secure their organization.
+
 ---
 
 ### 🌲 My Work
